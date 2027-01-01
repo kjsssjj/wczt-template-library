@@ -1,0 +1,60 @@
+{
+ "1078": {
+  "name": "京东电商",
+  "route": "/images/pages/baseTool?imagesId=ByrvyAVz",
+  "state": {
+   "txt": "收藏模板 收藏常用图模板后，会显示在这里，方便下次快速打开 图查询 首页 京东电商 最近打开 打开图分类后，会显示在这里，方便快速切换 打开页面 背景颜色 吸色 恢复 手机状态图标颜色 黑色 白色 苹果手机 安卓手机 苹果18 苹果17 苹果16 苹果14 苹果11 苹果7 苹果X 阿拉伯 时去0 取时间 充电 信号1 信号2 5GA 卡1数据 wifi 关闭 模式 定位 飞行 省电 6 电量数字",
+   "imgs": 18,
+   "imgbad": [
+    "https://flie.tuceamg1683.com/bgImages/jd/jd_bg2.jpg"
+   ],
+   "btn": [
+    "吸色",
+    "恢复",
+    "苹果手机",
+    "安卓手机",
+    "取时间",
+    "短 信",
+    "微 信",
+    "支付宝",
+    "银 行",
+    "自定义",
+    "取消通知栏",
+    "默 认"
+   ]
+  },
+  "request_failed": [],
+  "http_4xx": []
+ },
+ "5523": {
+  "name": "个人中心",
+  "route": "/images/pages/baseTool?imagesId=d3JVABJt",
+  "state": {
+   "txt": "收藏模板 收藏常用图模板后，会显示在这里，方便下次快速打开 图查询 首页 京东电商 个人中心 最近打开 打开图分类后，会显示在这里，方便快速切换 打开页面 背景颜色 吸色 恢复 手机状态图标颜色 黑色 白色 苹果手机 安卓手机 苹果18 苹果17 苹果16 苹果14 苹果11 苹果7 苹果X 阿拉伯 时去0 取时间 充电 信号1 信号2 5GA 卡1数据 wifi 关闭 模式 定位 飞行 省电 6",
+   "imgs": 29,
+   "imgbad": [
+    "https://flies1.wc5678.com/file/images/1.jpg",
+    "https://flie.tuceamg1683.com/bgImages/jd/jd_bg2.jpg"
+   ],
+   "btn": [
+    "吸色",
+    "恢复",
+    "苹果手机",
+    "安卓手机",
+    "取时间",
+    "短 信",
+    "微 信",
+    "支付宝",
+    "银 行",
+    "自定义",
+    "取消通知栏",
+    "默 认"
+   ]
+  },
+  "request_failed": [
+   "GET https://flies1.wc5678.com/file/images/1.jpg (net::ERR_ADDRESS_UNREACHABLE)",
+   "GET https://flies1.wc5678.com/file/images/1.jpg (net::ERR_ADDRESS_UNREACHABLE)"
+  ],
+  "http_4xx": []
+ }
+}
