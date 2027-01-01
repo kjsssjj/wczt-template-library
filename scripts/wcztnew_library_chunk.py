@@ -1,3 +1,4 @@
+# [已废弃 2027-01-02] 旧版：>5KB 即视为成功、先入库后校验、断点看记录不看磁盘 → 会永久跳过全透明图。请改用 wcztnew_renders_v2.py + crawl_wczt_library_v2_driver.py。
 # 落盘版出图：把每页「保存图片」下载的 PNG 存在 LIB 目录（不再删除），记录 md5/size/contrast
 import json, os, hashlib, time, sys
 from PIL import Image

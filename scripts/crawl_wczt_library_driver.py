@@ -1,3 +1,4 @@
+# [已废弃 2027-01-02] 旧版：>5KB 即视为成功、先入库后校验、断点看记录不看磁盘 → 会永久跳过全透明图。请改用 wcztnew_renders_v2.py + crawl_wczt_library_v2_driver.py。
 #!/usr/bin/env python3
 """全量导出图落盘驱动：6739 页逐页导出 PNG 存 library/，2 路并发、每块 30 页、可断点续跑。"""
 import json, os, glob, threading, urllib.request, time

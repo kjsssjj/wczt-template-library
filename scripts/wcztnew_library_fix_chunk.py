@@ -1,3 +1,4 @@
+# [已废弃 2027-01-02] 旧版：>5KB 即视为成功、先入库后校验、断点看记录不看磁盘 → 会永久跳过全透明图。请改用 wcztnew_renders_v2.py + crawl_wczt_library_v2_driver.py。
 # 落盘补跑（逐次放宽 + 纯 JS 触发兜底）：最多 4 次，goto 60s
 import json, os, hashlib, time
 from PIL import Image

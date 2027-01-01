@@ -1,3 +1,4 @@
+# [已废弃 2027-01-02] 旧版：>5KB 即视为成功、先入库后校验、断点看记录不看磁盘 → 会永久跳过全透明图。请改用 wcztnew_renders_v2.py + crawl_wczt_library_v2_driver.py。
 #!/usr/bin/env python3
 """图库落盘补跑驱动：等主轮跑完 → 对缺图/失败页用放宽超时的分块重跑，最多 4 轮，直到无进展。"""
 import json, os, glob, threading, urllib.request, time, sys
