@@ -1,0 +1,8 @@
+端到端校验（2027-01-01 18:28 UTC+8）
+远端仓库 https://github.com/kjsssjj/wczt-template-library  branch main
+- 远端 library blob: 6739 / 本地 6739，truncated=false
+- git blob sha 逐条一致: 6739 / 6739（不一致 0）
+- 文件大小 vs library_manifest.csv: 6739 / 6739（不一致 0），远端合计 3.78 GB
+- 远端缺失: 0
+- 随机抽 30 张从 raw.githubusercontent.com 下载算 md5: 30 / 30 与清单一致
+  （校验脚本 /root/git/verify_remote_full.py）
