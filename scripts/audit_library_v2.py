@@ -45,10 +45,12 @@ for f in files:
         blank.append((f, round(ink, 4)))
     rows.append((f, f[:5], names.get(int(f[:5]), ""), len(b), md5, dims, alpha, tag))
 
-with open(f"{REP}/library_manifest.csv", "w", encoding="utf-8") as fh:
-    fh.write("file,idx,name,bytes,md5,dims,alpha,status\n")
+import csv
+with open(f"{REP}/library_manifest.csv", "w", encoding="utf-8", newline="") as fh:
+    w = csv.writer(fh)
+    w.writerow(["file", "idx", "name", "bytes", "md5", "dims", "alpha", "status"])
     for r in rows:
-        fh.write(",".join(str(x) for x in r) + "\n")
+        w.writerow(r)
 
 dups = {k: v for k, v in md5c.items() if len(v) > 1}
 audit = {
