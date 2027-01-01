@@ -1,0 +1,16 @@
+{
+ "files": 6739,
+ "expected": 6739,
+ "missing": [],
+ "total_bytes": 4060102167,
+ "unique_md5": 5249,
+ "dup_files": 1490,
+ "near_blank": [
+  [
+   "01560.png",
+   "回执",
+   0.0
+  ]
+ ],
+ "bad": 0
+}
