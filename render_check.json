@@ -1,0 +1,324 @@
+[
+ {
+  "idx": 125,
+  "tile": "台湾银行",
+  "name": "富邦银行收款",
+  "ok": false,
+  "why": "Page.wait_for_selector: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"textar"
+ },
+ {
+  "idx": 496,
+  "tile": "招商银行",
+  "name": "收支明细",
+  "fields": 10,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00496_e0f27c4f-b597-4972-b9f6-17693ccdf4ff.png",
+  "size": 491628
+ },
+ {
+  "idx": 400,
+  "tile": "建设银行",
+  "name": "新-支出详情1",
+  "fields": 13,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00400_82d65606-24a1-4f62-b13e-92b8663a159a.png",
+  "size": 426827
+ },
+ {
+  "idx": 520,
+  "tile": "邮政银行",
+  "name": "转账失败",
+  "fields": 13,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00520_18998836-53f9-41d2-9052-0cd3a3c27d12.png",
+  "size": 476444
+ },
+ {
+  "idx": 4991,
+  "tile": "台湾股票",
+  "name": "持仓2",
+  "fields": 5,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/04991_4a8162bc-37b4-47ba-9ea8-fc8573ab9d03.png",
+  "size": 82303
+ },
+ {
+  "idx": 5889,
+  "tile": "日本定制股票2",
+  "name": "黑-订单详情1",
+  "fields": 5,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05889_339a8a4a-15a9-46a8-a021-a0319d069341.png",
+  "size": 545082
+ },
+ {
+  "idx": 5430,
+  "tile": "美股",
+  "name": "德语卖出成交",
+  "fields": 16,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05430_012c41f3-debb-4cee-8bfb-486713888d26.png",
+  "size": 583584
+ },
+ {
+  "idx": 5447,
+  "tile": "美股",
+  "name": "美国股票2",
+  "fields": 16,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05447_2b468d5c-e240-40c7-b666-08d90488c956.png",
+  "size": 81883
+ },
+ {
+  "idx": 6121,
+  "tile": "新-微信",
+  "name": "新账单4",
+  "fields": 16,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/06121_d1848e00-51e2-409e-a26c-971f2c98a096.png",
+  "size": 83999
+ },
+ {
+  "idx": 630,
+  "tile": "话费充值",
+  "name": "支付宝电信话费",
+  "fields": 9,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00630_3e50ae3d-b148-4ed9-b22d-8bdd1f42aa83.png",
+  "size": 83999
+ },
+ {
+  "idx": 634,
+  "tile": "话费充值",
+  "name": "话费手机",
+  "fields": 7,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00634_c475add6-5fcc-4e34-989c-a6948c05d42b.png",
+  "size": 524201
+ },
+ {
+  "idx": 1286,
+  "tile": "新-支付宝",
+  "name": "新-退款4",
+  "fields": 13,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01286_6a612458-a76a-4b45-a132-08b2553faec3.png",
+  "size": 479133
+ },
+ {
+  "idx": 1216,
+  "tile": "银行短信",
+  "name": "邮储银行",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01216_5dcccfbf-a273-495c-ba61-7b6674832158.png",
+  "size": 277744
+ },
+ {
+  "idx": 678,
+  "tile": "微信聊天",
+  "name": "定做网页",
+  "fields": 5,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00678_ef201413-b35e-4612-908a-25322e0c497e.png",
+  "size": 209566
+ },
+ {
+  "idx": 5795,
+  "tile": "通话记录",
+  "name": "苹果黑",
+  "fields": 5,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05795_065d788b-692e-4868-929a-e8c145b0e832.png",
+  "size": 82303
+ },
+ {
+  "idx": 1226,
+  "tile": "银行短信",
+  "name": "中国银行名字",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01226_00a81c90-9828-4bb0-af00-02d70b55e80b.png",
+  "size": 678409
+ },
+ {
+  "idx": 2477,
+  "tile": "808币",
+  "name": "出售挂单",
+  "fields": 16,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/02477_8343e300-bf31-466d-9629-30c557722831.png",
+  "size": 590926
+ },
+ {
+  "idx": 6081,
+  "tile": "Safepal",
+  "name": "BTC记录",
+  "fields": 16,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/06081_d671716e-dcdc-47e7-9d3d-fbdf1159e6f5.png",
+  "size": 683948
+ },
+ {
+  "idx": 2295,
+  "tile": "OKX",
+  "name": "英文-提币",
+  "fields": 6,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/02295_785e8f3e-ed8a-4e8b-b0cb-804a1dd27039.png",
+  "size": 961960
+ },
+ {
+  "idx": 2328,
+  "tile": "OKX",
+  "name": "新-资产",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/02328_80434d44-b067-410a-954d-5b8c15ccb73a.png",
+  "size": 82303
+ },
+ {
+  "idx": 1396,
+  "tile": "酒店预定",
+  "name": "模板4",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01396_5d8a1ed9-3f41-4de4-80bf-89a40e5e07a1.png",
+  "size": 978363
+ },
+ {
+  "idx": 1398,
+  "tile": "酒店预定",
+  "name": "同城旅行模板",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01398_65828297-6136-47a3-8fce-adb11ab78977.png",
+  "size": 688939
+ },
+ {
+  "idx": 1204,
+  "tile": "国际机票",
+  "name": "日本ANA",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01204_a9273181-4936-4d6e-ae5b-94fc679fe40b.png",
+  "size": 82303
+ },
+ {
+  "idx": 1199,
+  "tile": "国际机票",
+  "name": "美国机票预览",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01199_3d1dca3a-63d8-494d-b6b0-72fc0b9a9dd2.png",
+  "size": 82303
+ },
+ {
+  "idx": 1405,
+  "tile": "海外护照证件",
+  "name": "印尼护照封面1",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01405_7e252ca1-8e79-40b4-9457-24b140267683.png",
+  "size": 82303
+ },
+ {
+  "idx": 1251,
+  "tile": "发票",
+  "name": " 税收电子证明2",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01251_2f5f4ec1-902b-49b0-860f-83aa034703ad.png",
+  "size": 82303
+ },
+ {
+  "idx": 1250,
+  "tile": "发票",
+  "name": " 税收电子证明1",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01250_ac604906-aeb5-4ff9-bbb3-c67f7fd02207.png",
+  "size": 82303
+ },
+ {
+  "idx": 5917,
+  "tile": "捐款证书",
+  "name": "模板5",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05917_3d5831f1-0bc5-4e72-820a-3d25526577a2.png",
+  "size": 82303
+ },
+ {
+  "idx": 4182,
+  "tile": "墨西哥银行",
+  "name": "转账2(新)",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/04182_7396aa66-3b5a-41e5-bf6e-9c35ac354352.png",
+  "size": 902013
+ },
+ {
+  "idx": 4625,
+  "tile": "越南",
+  "name": "新-收款3",
+  "fields": 14,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/04625_7ac8ffdc-d363-4f6f-8316-946a2b400ed0.png",
+  "size": 100144
+ },
+ {
+  "idx": 5237,
+  "tile": "约旦银行",
+  "name": "转账13",
+  "fields": 11,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05237_9af0826e-ee16-4906-87f9-129da54dadcb.png",
+  "size": 588693
+ },
+ {
+  "idx": 6165,
+  "tile": "新-越南",
+  "name": "新-收款7",
+  "fields": 15,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/06165_99cde9f6-b76f-40cc-a5d6-fd7e700c80cc.png",
+  "size": 599554
+ },
+ {
+  "idx": 6694,
+  "tile": "图册定做19",
+  "name": "到账通知6",
+  "fields": 8,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/06694_8ad00f6e-4742-4be4-8c66-b0f6723e770b.png",
+  "size": 280299
+ },
+ {
+  "idx": 5981,
+  "tile": "定制36",
+  "name": "账变详情",
+  "fields": 9,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05981_0f597e0f-472b-4c2d-883c-b1fbff5a5fa8.png",
+  "size": 296760
+ },
+ {
+  "idx": 5481,
+  "tile": "定制1",
+  "name": "提现成功",
+  "fields": 5,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05481_ecf5b83f-f70c-46a6-ad58-5c326177d6ba.png",
+  "size": 653888
+ },
+ {
+  "idx": 5630,
+  "tile": "定制26",
+  "name": "认证-待公布",
+  "fields": 9,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05630_26d08d27-5e79-431c-ab14-0c2666c40494.png",
+  "size": 1142319
+ }
+]

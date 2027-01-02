@@ -1,0 +1,122 @@
+[
+ {
+  "idx": 4991,
+  "name": "持仓2",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/04991_v2_658cb40c-7e4c-4191-8989-8ce63b39efff.png",
+  "size": 1118154
+ },
+ {
+  "idx": 5795,
+  "name": "苹果黑",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05795_v2_3e47f29f-69b6-48a2-9694-f3c0c99f1055.png",
+  "size": 760896
+ },
+ {
+  "idx": 2328,
+  "name": "新-资产",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/02328_v2_aceb5c51-4d89-4a31-af43-11638ce1c28d.png",
+  "size": 736792
+ },
+ {
+  "idx": 1204,
+  "name": "日本ANA",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01204_v2_01ec1638-9bb6-42d1-bfc7-49a0318fa31e.png",
+  "size": 2007561
+ },
+ {
+  "idx": 1199,
+  "name": "美国机票预览",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01199_v2_6e9cb80b-ed2b-49ec-b9e3-657d3008978f.png",
+  "size": 1994146
+ },
+ {
+  "idx": 1405,
+  "name": "印尼护照封面1",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01405_v2_058eafb5-fbc2-4933-9f92-e43c65f9e012.png",
+  "size": 1782216
+ },
+ {
+  "idx": 1251,
+  "name": " 税收电子证明2",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01251_v2_0dbadf5f-7604-4a5a-8ad4-2a84a9c9b45b.png",
+  "size": 1030163
+ },
+ {
+  "idx": 1250,
+  "name": " 税收电子证明1",
+  "ready": false,
+  "painted": null,
+  "fields": 2,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/01250_v2_1ac5ac1d-0ee1-4934-9b0d-f5cb7538bdd7.png",
+  "size": 666562
+ },
+ {
+  "idx": 5917,
+  "name": "模板5",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/05917_v2_86a9d5b1-5a1c-44b5-b732-4a797000b8a0.png",
+  "size": 1594999
+ },
+ {
+  "idx": 6121,
+  "name": "新账单4",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/06121_v2_d1b915c3-a867-4ad1-9c6f-e202f1762c70.png",
+  "size": 539946
+ },
+ {
+  "idx": 630,
+  "name": "支付宝电信话费",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00630_v2_03423638-2199-48c0-b6b6-fc0b34bc840a.png",
+  "size": 1480081
+ },
+ {
+  "idx": 125,
+  "name": "富邦银行收款",
+  "ready": false,
+  "painted": null,
+  "fields": 0,
+  "ok": true,
+  "file": "/opt/playwright-web/reports/wczt_pages/render/00125_v2_24e42a80-c455-43f0-84db-c960c047c2d3.png",
+  "size": 234247
+ }
+]
