@@ -1,0 +1,337 @@
+{
+ "以图搜模板": {
+  "open": false,
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "超级编辑器": {
+  "open": false,
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "模板迁移/导入": {
+  "open": true,
+  "title": "模板迁移/导入",
+  "text": "模板迁移/导入 一键迁移所有图的填写内容，以及通过“添加模板”保存的多套数据。 一键全部导出 保存到文件，换电脑可导入 导入数据 选择之前导出的 .wcdata 文件 仅包含填写数据和多模板，不包含模板原图、素材加载缓存或登录信息。文件在本机处理，不上传服务器。每次最多迁移 64MB，超出优先常用模板；参考使用记录、最近使用、收藏和已打开的图。大文件分段读取，最大支持 512MB。",
+  "buttons": [
+   "Close",
+   "一键全部导出 保存到文件，换电脑可导入",
+   "导入数据 选择之前导出的 .wcdata 文件"
+  ],
+  "inputs": [
+   {
+    "tag": "INPUT",
+    "type": "file",
+    "ph": "",
+    "val": ""
+   }
+  ],
+  "tabs": [],
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "公告": {
+  "open": true,
+  "title": "公告",
+  "text": "公告 【旺财作图正版】新增功能更新公告 更新时间：2026年12月31日 更新内容： 1. 以图搜模板 手里有截图，想找同款模板？点首页顶部搜索框旁的相机图标，选择、拖入或粘贴截图，就能查看相似模板 2. 超级编辑器上线 输入网址或导入本地 HTML，就能在预览中修改文字、替换图片，还能调整手机状态栏。编辑完成后，可直接复制或保存为普通截图或长图 3. 微信单聊、群聊定位升级 新增海外位置搜索；地图页面浅色/深色选择；地图一/地图二，搜索额度无限制使用。 【旺财作图正版】技术团队",
+  "buttons": [
+   "Close"
+  ],
+  "inputs": [],
+  "tabs": [],
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "设置": {
+  "open": true,
+  "title": "系统设置",
+  "text": "系统设置 首页样式 gxfc888 新版 旺财 图册 首页字号 默认 小 中 大 图库 充值 修改密码 退出登录 手机栏设置 全局 单图 分类 手机栏记忆 不记忆 记忆 图片颜色 无 黑白 布局 默认 1号布局 手机栏 默认 按钮 全局字体 默认 字体2 模板迁移/导入 迁移填写内容和多模板，方便换电脑继续使用 导出 / 导入 清除缓存 清空本地缓存并重新进入系统 清除所有缓存 时区设置 取 消确 定",
+  "buttons": [
+   "Close",
+   "gxfc888",
+   "新版",
+   "旺财",
+   "图册",
+   "图库",
+   "充值",
+   "修改密码",
+   "退出登录",
+   "导出 / 导入",
+   "清除所有缓存",
+   "时区设置",
+   "取 消",
+   "确 定"
+  ],
+  "inputs": [
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "0"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "-1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "3"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "one"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "menu"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "one"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "not"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   }
+  ],
+  "tabs": [],
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "卡密充值": {
+  "open": true,
+  "title": "充值(卡密不可重复使用)",
+  "text": "充值(卡密不可重复使用) 复制客服发给你的卡密(一窜数字+字母的字符串)放入以下输入框点确定即可 取 消确 定",
+  "buttons": [
+   "Close",
+   "取 消",
+   "确 定"
+  ],
+  "inputs": [
+   {
+    "tag": "INPUT",
+    "type": "text",
+    "ph": "",
+    "val": ""
+   }
+  ],
+  "tabs": [],
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "系统设置": {
+  "open": true,
+  "title": "系统设置",
+  "text": "系统设置 首页样式 gxfc888 新版 旺财 图册 首页字号 默认 小 中 大 图库 充值 修改密码 退出登录 手机栏设置 全局 单图 分类 手机栏记忆 不记忆 记忆 图片颜色 无 黑白 布局 默认 1号布局 手机栏 默认 按钮 全局字体 默认 字体2 模板迁移/导入 迁移填写内容和多模板，方便换电脑继续使用 导出 / 导入 清除缓存 清空本地缓存并重新进入系统 清除所有缓存 时区设置 取 消确 定",
+  "buttons": [
+   "Close",
+   "gxfc888",
+   "新版",
+   "旺财",
+   "图册",
+   "图库",
+   "充值",
+   "修改密码",
+   "退出登录",
+   "导出 / 导入",
+   "清除所有缓存",
+   "时区设置",
+   "取 消",
+   "确 定"
+  ],
+  "inputs": [
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "0"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "-1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "3"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "one"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "menu"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "one"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "not"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "all"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "1"
+   },
+   {
+    "tag": "INPUT",
+    "type": "radio",
+    "ph": "",
+    "val": "2"
+   }
+  ],
+  "tabs": [],
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "多开窗口": {
+  "open": false,
+  "clicked": true,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "简": {
+  "open": false,
+  "clicked": false,
+  "url": "https://wcztnew.com/#/home"
+ },
+ "主题色": {
+  "open": false,
+  "clicked": false,
+  "url": "https://wcztnew.com/#/home"
+ }
+}
